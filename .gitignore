@@ -1,0 +1,13 @@
+﻿# PlatformIO build output
+.pio/
+
+# IDE files
+.vscode/
+.idea/
+
+# Sensitive credentials - NEVER commit this!
+main/credentials.h
+
+# OS files
+Thumbs.db
+.DS_Store
